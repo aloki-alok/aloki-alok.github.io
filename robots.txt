@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://aloki-alok.github.io/sitemap.xml
 Sitemap: https://aloki-alok.github.io/kage/sitemap.xml
+Sitemap: https://aloki-alok.github.io/blood-docx/sitemap.xml
